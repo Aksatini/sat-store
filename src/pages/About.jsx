@@ -68,10 +68,6 @@ export default function About() {
             <div>💬 Discord: <strong>seu_user#0000</strong></div>
             <div>📨 Email: <strong>seuemail@gmail.com</strong></div>
           </div>
-
-          <p style={{ marginBottom: 0, marginTop: 12, color: "#cfcfcf" }}>
-            *Se quiser, eu posso criar uma página de “Contato” separada com formulário também.*
-          </p>
         </div>
       </section>
     </div>
